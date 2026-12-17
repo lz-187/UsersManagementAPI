@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Site Internet</title>
+</head>
+<body>
+    <h1 id="h1">Bienvenue </h1>
+    <button id="logout">log-out</button>
+    <script>
+        if(sessionStorage.getItem('userLogged')){
+            let user = sessionStorage.getItem('userLogged')
+            user = JSON.parse(user)
+            document.getElementById('h1').textContent+=String(user.pseudo)
+
+            let btn = document.getElementById('logout')
+            btn.addEventListener('click', function(){
+                sessionStorage.removeItem('userLogged')
+                window.location.href='login.html'
+            })
+        }
+        else{
+            window.location.href='login.html'
+        }
+    </script>
+</body>
+</html>

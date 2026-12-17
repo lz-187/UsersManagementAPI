@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Log-In</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>Log-In</h1>
+    <script>localStorage.setItem('currentPage', 'login')</script>
+    <script type="module" src="script.js"></script>
+    <a href="signin.html">no account ?</a>
+    <section id="section">
+        <form id="loginform">
+            <input type="text" id="emailLog" placeholder="email">
+            <input type="password" id="passwordLog" placeholder="password">
+            <br>
+            <button id="submitLog">log-in</button>
+        </form>
+    </section>
+</body>
+</html>

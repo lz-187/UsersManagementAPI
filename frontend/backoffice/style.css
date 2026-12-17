@@ -1,0 +1,26 @@
+body{
+    margin:0;
+    margin-top:20px;
+}
+
+th{
+    background: rgb(74, 146, 107);
+    color:white;
+}
+
+button{
+    color:white;
+    background-color: red;
+    padding:10px;
+    border-radius: 25px;
+}
+
+td, th{
+    border: solid 2px black;
+    padding:10px;
+    text-align: center;
+}
+
+#userTable{
+    justify-self: center;
+}
